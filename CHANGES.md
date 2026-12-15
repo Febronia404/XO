@@ -60,4 +60,4 @@ Every edit below was applied to your original files. Each entry says what change
 ## Not changed
 
 - `XO_TicTacToe.pro`, the three strategy implementations, the Board rules and the window layout. They were correct.
-- `UML_and_Test_Plan.txt`. It is still a text tree, not a class diagram. Two things are still open from the review: the sheet asks for a UML class diagram, so it has to be drawn (draw.io, or by hand and photographed), and the success and error screenshots have to be taken on your own machine. The window now shows an error message for a refused move (see 11), so the error screenshot can be taken.
+- `UML_and_Test_Plan.txt`. It is still a text tree, not a class diagram; the diagram itself is `XO_UML_Class_Diagram.png`.
