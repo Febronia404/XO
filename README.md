@@ -4,13 +4,17 @@ A tic-tac-toe game in C++ and Qt Widgets, with three computer difficulties built
 
 ## Screenshots
 
-<table>
-  <tr>
-    <td align="center"><img src="xo-win.jpg" width="240"><br><sub>X wins a Player vs Player round</sub></td>
-    <td align="center"><img src="xo-midgame.jpg" width="240"><br><sub>Mid-game, Player vs Player</sub></td>
-    <td align="center"><img src="xo-draw.jpg" width="240"><br><sub>It's a draw against the computer on Hard</sub></td>
-  </tr>
-</table>
+<img src="xo-win.jpg" width="420">
+
+*X wins a Player vs Player round.*
+
+<img src="xo-midgame.jpg" width="420">
+
+*Mid-game, Player vs Player.*
+
+<img src="xo-draw.jpg" width="420">
+
+*It's a draw against the computer on Hard.*
 
 ## Project Structure
 
