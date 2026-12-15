@@ -30,7 +30,7 @@ A tic-tac-toe game in C++ and Qt Widgets, with three computer difficulties built
 
 ## How to Run
 
-1. Extract the ZIP file.
+1. Clone or download the repository.
 2. Open `XO_TicTacToe.pro` in Qt Creator.
 3. Select an installed Qt Desktop kit.
 4. Click Build, then Run.
