@@ -52,7 +52,12 @@ Every edit below was applied to your original files. Each entry says what change
 **What:** the "GUI only" line is corrected, the tests are listed in the project structure with a TESTS section on how to build and run them, a CLASSES AND PUBLIC INTERFACE section documents every class, and a note says that changing a setting starts a new round.
 **Why:** the sheet asks for a README covering build and run plus the API. The old line was also wrong: XOGame keeps the score counters as well as drawing the window.
 
+## 11. XOGame.cpp: a refused move now reports why in the status line
+
+**What:** a refused move now reports why in the status line (occupied cell, or the round is over), so the error state can be seen and screenshotted; occupied cells are no longer disabled during the human turn.
+**Why:** the refusal is now handled where the player can see it.
+
 ## Not changed
 
 - `XO_TicTacToe.pro`, the three strategy implementations, the Board rules and the window layout. They were correct.
-- `UML_and_Test_Plan.txt`. It is still a text tree, not a class diagram. Two things are still open from the review: the sheet asks for a UML class diagram, so it has to be drawn (draw.io, or by hand and photographed), and the success and error screenshots have to be taken on your own machine. The window also has no error message yet, so an error screenshot has nothing to show until one is added.
+- `UML_and_Test_Plan.txt`. It is still a text tree, not a class diagram. Two things are still open from the review: the sheet asks for a UML class diagram, so it has to be drawn (draw.io, or by hand and photographed), and the success and error screenshots have to be taken on your own machine. The window now shows an error message for a refused move (see 11), so the error screenshot can be taken.
