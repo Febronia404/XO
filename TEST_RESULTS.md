@@ -52,3 +52,4 @@ The program does not seed the generator, so it is deterministic: these exact num
 ## What this does not cover
 
 The window itself: layout, colours, the message box at the end of a round, and the score line. Those need a person looking at the screen, and the sheet asks for screenshots of a success state and an error state, which still have to be taken.
+
