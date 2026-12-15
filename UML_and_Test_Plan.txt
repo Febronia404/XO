@@ -1,0 +1,36 @@
+UML CLASS RELATIONSHIPS (TEXT VERSION)
+
+                 Player (abstract)
+                 /              \
+          HumanPlayer        ComputerPlayer
+                                  |
+                                  | owns a Strategy
+                                  v
+                            Strategy (abstract)
+                          /        |         \
+                 RandomStrategy MediumStrategy MinimaxStrategy
+
+Game uses:
+- Board
+- two Player objects
+
+XOGame (GUI) uses Game.
+main.cpp creates XOGame.
+
+TEST PLAN
+1. X wins across the top row: X at 0,1,2.
+2. X wins across the middle row: X at 3,4,5.
+3. X wins across the bottom row: X at 6,7,8.
+4. X wins down the left column: X at 0,3,6.
+5. X wins down the middle column: X at 1,4,7.
+6. X wins down the right column: X at 2,5,8.
+7. X wins diagonal: X at 0,4,8.
+8. X wins reverse diagonal: X at 2,4,6.
+9. Repeat win checks for O.
+10. Draw: fill all nine cells without a winning line.
+11. Invalid move: click an already occupied cell; board must not change.
+12. Easy: computer chooses an available cell.
+13. Medium: computer takes a winning move if available; otherwise blocks an
+    immediate human win if available.
+14. Hard: Minimax should never lose when used correctly.
+15. Reset Scores: all displayed scores return to zero.
