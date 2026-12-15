@@ -174,8 +174,13 @@ void XOGame::startRound()
 
 void XOGame::handleCellClick(int index)
 {
-    if (!game.makeHumanMove(index))
+    if (!game.makeHumanMove(index)) {
+        if (game.isFinished())
+            statusLabel->setText("The round is over. Press New Round.");
+        else
+            statusLabel->setText("That cell is already taken.");
         return;
+    }
 
     refreshBoard();
     if (game.isFinished()) {
@@ -204,7 +209,7 @@ void XOGame::refreshBoard()
     for (int i = 0; i < 9; ++i) {
         char mark = game.getBoard().at(i);
         cells[i]->setText(mark == ' ' ? "" : QString(QChar(mark)));
-        cells[i]->setEnabled(mark == ' ' && !game.isFinished() && !game.isComputerTurn());
+        cells[i]->setEnabled(!game.isFinished() && !game.isComputerTurn());
         if (mark == 'X')
             cells[i]->setStyleSheet("QPushButton { background: white; border: 2px solid #e7c8df; border-radius: 14px; color: #bd659d; }");
         else if (mark == 'O')
