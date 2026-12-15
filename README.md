@@ -6,9 +6,9 @@ A tic-tac-toe game in C++ and Qt Widgets, with three computer difficulties built
 
 <table>
   <tr>
-    <td align="center"><img src="xo-win.png" width="240"><br><sub>X wins a Player vs Player round</sub></td>
-    <td align="center"><img src="xo-midgame.png" width="240"><br><sub>Mid-game, Player vs Player</sub></td>
-    <td align="center"><img src="xo-draw.png" width="240"><br><sub>It's a draw against the computer on Hard</sub></td>
+    <td align="center"><img src="xo-win.jpg" width="240"><br><sub>X wins a Player vs Player round</sub></td>
+    <td align="center"><img src="xo-midgame.jpg" width="240"><br><sub>Mid-game, Player vs Player</sub></td>
+    <td align="center"><img src="xo-draw.jpg" width="240"><br><sub>It's a draw against the computer on Hard</sub></td>
   </tr>
 </table>
 
