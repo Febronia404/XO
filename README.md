@@ -1,4 +1,4 @@
-<img src="docs/preview.gif" width="100%" alt="Real screens from the game: a mid-game board, X completing a line, and a drawn board" />
+<img src="docs/screens.gif" width="100%" alt="Real screens from the game: a mid-game board, X completing a line, and a drawn board" />
 
 *Real screens from the game: a mid-game board, X completing a line, and a draw.*
 
