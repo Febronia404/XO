@@ -1,6 +1,7 @@
-<img src="docs/xo-screens.gif" width="100%" alt="Real screens from the game: a mid-game board, X completing a line, and a drawn board" />
+<img src="docs/xo-banner.svg" width="100%" alt="A pixel character throws X and O marks onto a tic-tac-toe board and a row of X lights up as the win" />
 
-*Real screens from the game: a mid-game board, X completing a line, and a draw.*
+*A round plays itself: the marks land one by one and a row of X lights up.*
+
 
 # XO Tic-Tac-Toe - Qt Widgets / C++
 
