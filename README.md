@@ -1,3 +1,7 @@
+<img src="docs/preview.gif" width="100%" alt="Real screens from the game: a mid-game board, X completing a line, and a drawn board" />
+
+*Real screens from the game: a mid-game board, X completing a line, and a draw.*
+
 # XO Tic-Tac-Toe - Qt Widgets / C++
 
 A tic-tac-toe game in C++ and Qt Widgets, with three computer difficulties built on an abstract `Player` hierarchy and the Strategy pattern. Object-Oriented Programming project.
